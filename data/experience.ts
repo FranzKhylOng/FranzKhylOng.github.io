@@ -12,6 +12,21 @@ export interface ExperienceItem {
 
 export const experienceData: ExperienceItem[] = [
   {
+    id: "4",
+    company: "STRATPOINT",
+    roles: [
+      {
+        title: "Intermediate Backend Engineer",
+        date: "May 2026 – January 2027",
+        description: [
+          "Developed and refactored core microservice API endpoints and backend business logic as part of Globe Telecom’s diagnostic tools modernization initiative.",
+          "Worked on an aggregator fan-out architecture across 10 external southbound APIs with a 5-minute caching layer cutting average response time by 60% (25s to 10s) despite external latency limits.",
+          "Handled complex business rules across extensive data fields while collaborating closely with the technical owner, frontend/backend developers, project managers, and external contacts to align requirements and ensure correct logic migration."
+        ]
+      }
+    ]
+  },
+  {
     id: "1",
     company: "ScaleForge",
     roles: [

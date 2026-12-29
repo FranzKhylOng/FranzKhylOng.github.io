@@ -39,6 +39,7 @@ export default function RootLayout({
         <main className="mx-auto min-h-screen max-w-[1600px] px-6 sm:px-12 md:px-24 lg:px-[150px]">
           {children}
         </main>
+        <div className="spotlight" />
       </body>
     </html>
   );
