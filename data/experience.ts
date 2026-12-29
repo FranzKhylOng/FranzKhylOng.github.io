@@ -12,7 +12,7 @@ export interface ExperienceItem {
 
 export const experienceData: ExperienceItem[] = [
   {
-    id: "4",
+    id: "1",
     company: "STRATPOINT",
     roles: [
       {
@@ -27,7 +27,7 @@ export const experienceData: ExperienceItem[] = [
     ]
   },
   {
-    id: "1",
+    id: "2",
     company: "ScaleForge",
     roles: [
       {
@@ -43,7 +43,7 @@ export const experienceData: ExperienceItem[] = [
     ]
   },
   {
-    id: "2",
+    id: "3",
     company: "The Coding School",
     roles: [
       {
@@ -63,7 +63,7 @@ export const experienceData: ExperienceItem[] = [
     ]
   },
   {
-    id: "3",
+    id: "4",
     company: "Questronix",
     roles: [
       {
