@@ -13,7 +13,7 @@ export interface ExperienceItem {
 export const experienceData: ExperienceItem[] = [
   {
     id: "1",
-    company: "STRATPOINT",
+    company: "Stratpoint Technologies",
     roles: [
       {
         title: "Intermediate Backend Engineer",
